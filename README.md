@@ -23,12 +23,29 @@ https://docs.google.com/document/d/1TBZkGCmIEVx7ImqoauXNtbTgWr9O9PbRPucMJDdLAJ8/
 ## ASIC layout
 *Corner view of my PicoPresent layout.*
 
-****
+<img width="1052" height="1075" alt="image" src="https://github.com/user-attachments/assets/ab804977-51e6-4eb0-af8f-95e15ae61c42" />
 
-*Zoom in view of my PicoPresent layout.*
 
-****
+*Zoom in view of part of my PicoPresent layout.*
+
+<img width="1067" height="737" alt="Screenshot 2026-11-21 164920" src="https://github.com/user-attachments/assets/8c33d255-fa50-411e-a42b-a028550cf5e0" />
+
 
 
 ## IOT PCB and connections
 
+For my IOT I based my design off of the Breakout board that Tiny Tapeout is likely to provide in the GF180MCU kit, I think this kit comes with 12 pin connectors spaced to the amount on my PCB. I ran out of time in the end so I could not make code for the actual IOT part but I made the PCB with an included led and two buttons, I was planning to use the led for when the system is encrypting/being used. The buttons, however, could have the first being an encrypt button and the other being a random key generator on the pico. Also just a note on the SMD components, it was the first time I have used SMD components.
+
+Schematic:
+
+<img width="3508" height="2480" alt="image" src="https://github.com/user-attachments/assets/71640d6e-66da-4e4b-91e0-bb4863bb1e88" />
+
+
+Footprint:
+
+<img width="2077" height="1587" alt="image" src="https://github.com/user-attachments/assets/44eb0b7a-a5e2-4bb3-a062-7079c525cec9" />
+
+
+3D View:
+
+<img width="2340" height="1542" alt="image" src="https://github.com/user-attachments/assets/951ae1f3-88a4-4b6a-ac9b-92edc1ef08a8" />
