@@ -19,6 +19,8 @@ https://docs.google.com/document/d/1TBZkGCmIEVx7ImqoauXNtbTgWr9O9PbRPucMJDdLAJ8/
 Regarding what I wrote on the thirdspace website, I made my last modlule using ai due to it being a small module, you can see the module in the 'AI Generated' tab of this google doc: 
 https://docs.google.com/document/d/1TBZkGCmIEVx7ImqoauXNtbTgWr9O9PbRPucMJDdLAJ8/edit?tab=t.e694qf89wilw
 
+Only the module shown is ai generated the other modules were made by me :).
+
 
 ## ASIC layout
 *Corner view of my PicoPresent layout.*
@@ -34,7 +36,7 @@ https://docs.google.com/document/d/1TBZkGCmIEVx7ImqoauXNtbTgWr9O9PbRPucMJDdLAJ8/
 
 ## IOT PCB and connections
 
-For my IOT I based my design off of the Breakout board that Tiny Tapeout is likely to provide in the GF180MCU kit, I think this kit comes with 12 pin connectors spaced to the amount on my PCB. I ran out of time in the end so I could not make code for the actual IOT part but I made the PCB with an included led and two buttons, I was planning to use the led for when the system is encrypting/being used. The buttons, however, could have the first being an encrypt button and the other being a random key generator on the pico. Also just a note on the SMD components, it was the first time I have used SMD components. 
+For my IOT I based my design off of the Breakout board that Tiny Tapeout is likely to provide in the GF180MCU kit, I think this kit comes with 12 pin connectors spaced to the amount on my PCB. I ran out of time in the end so I could not make code for the actual IOT part but I made the PCB with an included led and two buttons, I was planning to use the led for when the system is encrypting/being used. The buttons, however, could have the first being an encrypt button and the other being a random key generator on the pico. Also just a note on the SMD components, it was the first time I have used SMD components. Along with that I made sure that instead of just the traces the whole PCB has the full layer of copper on each layer, this ensures that any heat dissipates quicker, GND is more consistent across layers and lowers resistance around the board.
 
 Schematic:
 
