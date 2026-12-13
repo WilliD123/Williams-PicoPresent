@@ -8,9 +8,17 @@ Here is my repo for the present_80 project with Jonathan for thirdspace, This is
 **Language:** Verilog  
 **Target:** GF180MCU ASIC
 
+## Documents
+
+This is the document that I used to document my learning of verilog and making of everything, along with where I am saving all the images I needed across devices:
+https://docs.google.com/document/d/1TBZkGCmIEVx7ImqoauXNtbTgWr9O9PbRPucMJDdLAJ8/edit?tab=t.j7cz4qml4m89
+
+
 ## AI usage
 
-Regarding what I wrote on the thirdspace website
+Regarding what I wrote on the thirdspace website, I made my last modlule using ai due to it being a small module, you can see the module in the 'AI Generated' tab of this google doc: 
+https://docs.google.com/document/d/1TBZkGCmIEVx7ImqoauXNtbTgWr9O9PbRPucMJDdLAJ8/edit?tab=t.e694qf89wilw
+
 
 ## ASIC layout
 *Corner view of my PicoPresent layout.*
