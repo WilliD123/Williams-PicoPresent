@@ -1,0 +1,131 @@
+Cmp-Mod V01 Created by PcbNew   date = 2026-12-13T19:49:54
+
+BeginCmp
+TimeStamp = 045a2daf-00c7-45e0-b38a-6e7b406a725e
+Path = /d053eaca-fc6c-4147-b0f7-786cb4ab4d8b
+Reference = R4;
+ValeurCmp = 330;
+IdModule  = Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = 1a0889ce-7677-4b49-aecc-8e4cbc5c371a
+Path = /138fd0d1-908f-4937-86fc-fb0f4e17b624
+Reference = C3;
+ValeurCmp = 0.01;
+IdModule  = Capacitor_Tantalum_SMD:CP_EIA-2012-12_Kemet-R_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = 29a57cc0-54b4-462e-87c9-7c1bf8bce70c
+Path = /ffe42ac8-0d33-488c-ba54-5c11613e8241
+Reference = J6;
+ValeurCmp = Conn_01x12;
+IdModule  = Connector_PinSocket_2.54mm:PinSocket_1x12_P2.54mm_Vertical;
+EndCmp
+
+BeginCmp
+TimeStamp = 2bee044e-3fcc-4f4f-ac3c-c18d6da4655c
+Path = /00890a7a-9586-4561-8da4-846ab96be710
+Reference = R3;
+ValeurCmp = 10M;
+IdModule  = Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = 2e1caa57-9109-4db3-860e-08385465517c
+Path = /f7d64bbb-ac57-4f06-9167-351b918238b7
+Reference = J1;
+ValeurCmp = Conn_01x20;
+IdModule  = Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical;
+EndCmp
+
+BeginCmp
+TimeStamp = 37ec1b89-6de7-410c-83de-f83e8024badb
+Path = /fe74d852-e9d3-47db-afdd-28308f3981cb
+Reference = SW1;
+ValeurCmp = SW_Push;
+IdModule  = Button_Switch_THT:SW_PUSH_6mm;
+EndCmp
+
+BeginCmp
+TimeStamp = 633d7728-8815-4b4b-a188-68c618a8f204
+Path = /b121d1e5-d7be-4b40-888a-c0acba9e7c29
+Reference = R1;
+ValeurCmp = 5.1;
+IdModule  = Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = 7b7dfe75-3c93-44d1-833c-c9bfd44a8217
+Path = /4ba62bc6-cddd-45d2-bc67-d84ccf98f666
+Reference = C1;
+ValeurCmp = 4.7;
+IdModule  = Capacitor_Tantalum_SMD:CP_EIA-2012-12_Kemet-R_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = 7d3fb42a-5d22-4bf6-92ab-6c00efba02dd
+Path = /02a96e4d-837d-4e0b-b464-bc15cc2f842e
+Reference = J5;
+ValeurCmp = Conn_01x20;
+IdModule  = Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical;
+EndCmp
+
+BeginCmp
+TimeStamp = 7d88c7e5-1585-4d40-afa9-7d4d459b700a
+Path = /6ca31832-30e2-43be-9990-3732d2a323c1
+Reference = C2;
+ValeurCmp = 2.2;
+IdModule  = Capacitor_Tantalum_SMD:CP_EIA-2012-12_Kemet-R_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = 7dcfbe51-4de0-42b7-b333-bf5bb9ca3d87
+Path = /ebed19da-aff5-40de-826a-9635657f7ec3
+Reference = U1;
+ValeurCmp = TC2014-3.3VxCTTR;
+IdModule  = Package_TO_SOT_SMD:SOT-23-5;
+EndCmp
+
+BeginCmp
+TimeStamp = 84b8a554-b405-48d5-ba02-2ceb6888e355
+Path = /fdb1399b-6e49-4c64-8ea1-08827e99761a
+Reference = SW2;
+ValeurCmp = SW_Push;
+IdModule  = Button_Switch_THT:SW_PUSH_6mm;
+EndCmp
+
+BeginCmp
+TimeStamp = 8e27a01c-67a0-4cf8-b909-4e044f599a2b
+Path = /55deded2-1db1-4980-9d2c-e43941454be2
+Reference = R2;
+ValeurCmp = 5.1;
+IdModule  = Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = 9d5e7e87-65cf-4e89-b536-fc069131af58
+Path = /ebbebdd7-5684-4418-b43b-6283ca72b1e2
+Reference = J7;
+ValeurCmp = Conn_01x12;
+IdModule  = Connector_PinSocket_2.54mm:PinSocket_1x12_P2.54mm_Vertical;
+EndCmp
+
+BeginCmp
+TimeStamp = 9e841837-3bf8-41f1-93d9-61b5e7d1d09d
+Path = /43b26cbb-4bfa-4721-9b35-5f1e98cf407e
+Reference = J3;
+ValeurCmp = USB_C_Receptacle_USB2.0_14P;
+IdModule  = Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12;
+EndCmp
+
+BeginCmp
+TimeStamp = b32d427b-50c9-4397-a78d-e4c44dfe2a7a
+Path = /e7d8d134-8907-452e-81cd-940e7ad5550b
+Reference = D1;
+ValeurCmp = LED;
+IdModule  = LED_THT:LED_D1.8mm_W1.8mm_H2.4mm_Horizontal_O1.27mm_Z1.6mm;
+EndCmp
+
+EndListe
