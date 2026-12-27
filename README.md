@@ -65,6 +65,7 @@ Case open fully
 
 
 Along with actual pictures in fusion:
+
 Corner view
 <img width="1891" height="1068" alt="Screenshot 2026-12-27 123453" src="https://github.com/user-attachments/assets/56ef1ead-7bf3-4471-b1c9-0f7123f9b553" />
 
