@@ -59,27 +59,22 @@ I decided to make a case that would protect the asic, pico and PCB while still a
 I made a few renders:
 
 
-<img width="995" height="533" alt="Screenshot 2026-12-27 123311" src="https://github.com/user-attachments/assets/31eb6140-e59f-4e0d-9274-45181b52d956" />
-*Case Closed*
+<img width="995" height="533" alt="Screenshot 2026-12-27 123311" src="https://github.com/user-attachments/assets/31eb6140-e59f-4e0d-9274-45181b52d956" />*Case Closed*
 
 
 
-<img width="992" height="712" alt="Screenshot 2026-12-27 122944 (1)" src="https://github.com/user-attachments/assets/16fbf0f1-3a77-4422-8c87-fc1011d6e38c" />
-*Case Open*
+<img width="992" height="712" alt="Screenshot 2026-12-27 122944 (1)" src="https://github.com/user-attachments/assets/16fbf0f1-3a77-4422-8c87-fc1011d6e38c" />*Case Open*
 
 
 Along with actual pictures in fusion:
 
-<img width="1891" height="1068" alt="Screenshot 2026-12-27 123453" src="https://github.com/user-attachments/assets/56ef1ead-7bf3-4471-b1c9-0f7123f9b553" />
-*Corner View*
+<img width="1891" height="1068" alt="Screenshot 2026-12-27 123453" src="https://github.com/user-attachments/assets/56ef1ead-7bf3-4471-b1c9-0f7123f9b553" />*Corner View*
 
 
-<img width="1917" height="1077" alt="Screenshot 2026-12-27 123445" src="https://github.com/user-attachments/assets/9e7d2bda-64fb-4d6d-8828-5cfc47713bb3" />
-*Top Down View*
+<img width="1917" height="1077" alt="Screenshot 2026-12-27 123445" src="https://github.com/user-attachments/assets/9e7d2bda-64fb-4d6d-8828-5cfc47713bb3" />*Top Down View*
 
 
-<img width="1912" height="1078" alt="Screenshot 2026-12-27 123514" src="https://github.com/user-attachments/assets/6b29c8e3-a3b6-4220-8926-c3e84e4d518e" />
-*Back View
+<img width="1912" height="1078" alt="Screenshot 2026-12-27 123514" src="https://github.com/user-attachments/assets/6b29c8e3-a3b6-4220-8926-c3e84e4d518e" />*Back View*
 
 
 Next I might add a magnetic latch, stoppers for the buttons if the box is tipped upside down and plugs for the Usb-C cable holes.
