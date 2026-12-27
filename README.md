@@ -1,4 +1,4 @@
-# Williams-PicoPresent
+o# Williams-PicoPresent
 Here is my repo for the present_80 project with Jonathan for thirdspace, This is to be linked to our main repo in the readme.
 
 ### A Verilog implementation of the PRESENT-80 block cipher
@@ -51,3 +51,20 @@ Footprint:
 3D View:
 
 <img width="2340" height="1542" alt="image" src="https://github.com/user-attachments/assets/951ae1f3-88a4-4b6a-ac9b-92edc1ef08a8" />
+
+## PCB Case
+
+I decided to make a case that would protect the asic, pico and PCB while still allowing for the light, encrypt; decrypt buttons and 2 Usb-C cables for both power and the pico's programming. 
+
+I made a few renders :
+
+
+
+Along with actual pictures in fusion:
+
+
+
+Next I might add a magnetic latch, stoppers for the buttons if the box is tipped upside down and plugs for the Usb-C cable holes.
+
+Extra photos:
+
