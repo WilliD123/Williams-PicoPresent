@@ -41,16 +41,17 @@ For my IOT I based my design off of the Breakout board that Tiny Tapeout is like
 Images:
 
 
-<img width="3508" height="2480" alt="image" src="https://github.com/user-attachments/assets/71640d6e-66da-4e4b-91e0-bb4863bb1e88" />
-*Schematic*
+<img width="3508" height="2480" alt="image" src="https://github.com/user-attachments/assets/71640d6e-66da-4e4b-91e0-bb4863bb1e88" />*Schematic*
 
 
-<img width="2077" height="1587" alt="image" src="https://github.com/user-attachments/assets/44eb0b7a-a5e2-4bb3-a062-7079c525cec9" />
-*Footprint*
+
+<img width="2077" height="1587" alt="image" src="https://github.com/user-attachments/assets/44eb0b7a-a5e2-4bb3-a062-7079c525cec9" />*Footprint*
 
 
-<img width="2340" height="1542" alt="image" src="https://github.com/user-attachments/assets/951ae1f3-88a4-4b6a-ac9b-92edc1ef08a8" />
-*3D View*
+
+<img width="2340" height="1542" alt="image" src="https://github.com/user-attachments/assets/951ae1f3-88a4-4b6a-ac9b-92edc1ef08a8" />*3D View*
+
+
 
 ## PCB Case
 
@@ -66,15 +67,19 @@ I made a few renders:
 <img width="992" height="712" alt="Screenshot 2026-12-27 122944 (1)" src="https://github.com/user-attachments/assets/16fbf0f1-3a77-4422-8c87-fc1011d6e38c" />*Case Open*
 
 
+
 Along with actual pictures in fusion:
 
 <img width="1891" height="1068" alt="Screenshot 2026-12-27 123453" src="https://github.com/user-attachments/assets/56ef1ead-7bf3-4471-b1c9-0f7123f9b553" />*Corner View*
 
 
+
 <img width="1917" height="1077" alt="Screenshot 2026-12-27 123445" src="https://github.com/user-attachments/assets/9e7d2bda-64fb-4d6d-8828-5cfc47713bb3" />*Top Down View*
 
 
+
 <img width="1912" height="1078" alt="Screenshot 2026-12-27 123514" src="https://github.com/user-attachments/assets/6b29c8e3-a3b6-4220-8926-c3e84e4d518e" />*Back View*
+
 
 
 Next I might add a magnetic latch, stoppers for the buttons if the box is tipped upside down and plugs for the Usb-C cable holes.
