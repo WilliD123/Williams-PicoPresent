@@ -78,5 +78,3 @@ Back view
 
 Next I might add a magnetic latch, stoppers for the buttons if the box is tipped upside down and plugs for the Usb-C cable holes.
 
-Extra photos:
-
