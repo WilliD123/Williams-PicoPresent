@@ -85,5 +85,9 @@ Along with actual pictures in fusion:
 
 ––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––——–—
 
-Next I might add a magnetic latch, stoppers for the buttons if the box is tipped upside down and plugs for the Usb-C cable holes.
+Next I might add a magnetic latch, stoppers for the buttons if the box is tipped upside down and plugs for the Usb-C cable holes. 
+
+##Conclusion
+
+As I'm at the last part of this project I wanted to think about how its been. This project in particular is kind of every skill I have learnt from doing stuff with hack club combined. Overall this was a great project but definately not easy.
 
