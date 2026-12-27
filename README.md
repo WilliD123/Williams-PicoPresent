@@ -24,15 +24,12 @@ Only the module shown is ai generated the other modules were made by me :).
 
 
 ## ASIC layout
-*Corner view of my PicoPresent layout.*
 
-<img width="1052" height="1075" alt="image" src="https://github.com/user-attachments/assets/ab804977-51e6-4eb0-af8f-95e15ae61c42" />
+<img width="1052" height="1075" alt="image" src="https://github.com/user-attachments/assets/ab804977-51e6-4eb0-af8f-95e15ae61c42" />*Corner view of my PicoPresent layout.*
 
 ––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––——–—
 
-*Zoom in view of part of my PicoPresent layout.*
-
-<img width="1067" height="737" alt="Screenshot 2026-11-21 164920" src="https://github.com/user-attachments/assets/8c33d255-fa50-411e-a42b-a028550cf5e0" />
+<img width="1067" height="737" alt="Screenshot 2026-11-21 164920" src="https://github.com/user-attachments/assets/8c33d255-fa50-411e-a42b-a028550cf5e0" />*Zoom in view of part of my PicoPresent layout.*
 
 ––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––——–—
 
