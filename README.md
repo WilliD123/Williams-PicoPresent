@@ -30,13 +30,11 @@ Only the module shown is ai generated the other modules were made by me :).
 
 ––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––——–—
 
-
 *Zoom in view of part of my PicoPresent layout.*
 
 <img width="1067" height="737" alt="Screenshot 2026-11-21 164920" src="https://github.com/user-attachments/assets/8c33d255-fa50-411e-a42b-a028550cf5e0" />
 
 ––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––——–—
-
 
 ## IOT PCB and connections
 
@@ -49,16 +47,13 @@ Images:
 
 ––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––——–—
 
-
 <img width="2077" height="1587" alt="image" src="https://github.com/user-attachments/assets/44eb0b7a-a5e2-4bb3-a062-7079c525cec9" />*Footprint*
 
 ––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––——–—
 
-
 <img width="2340" height="1542" alt="image" src="https://github.com/user-attachments/assets/951ae1f3-88a4-4b6a-ac9b-92edc1ef08a8" />*3D View*
 
 ––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––——–—
-
 
 
 ## PCB Case
@@ -72,11 +67,9 @@ I made a few renders:
 
 ––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––——–—
 
-
 <img width="992" height="712" alt="Screenshot 2026-12-27 122944 (1)" src="https://github.com/user-attachments/assets/16fbf0f1-3a77-4422-8c87-fc1011d6e38c" />*Case Open*
 
 ––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––——–—
-
 
 Along with actual pictures in fusion:
 
@@ -84,16 +77,13 @@ Along with actual pictures in fusion:
 
 ––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––——–—
 
-
 <img width="1917" height="1077" alt="Screenshot 2026-12-27 123445" src="https://github.com/user-attachments/assets/9e7d2bda-64fb-4d6d-8828-5cfc47713bb3" />*Top Down View*
 
 ––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––——–—
 
-
 <img width="1912" height="1078" alt="Screenshot 2026-12-27 123514" src="https://github.com/user-attachments/assets/6b29c8e3-a3b6-4220-8926-c3e84e4d518e" />*Back View*
 
 ––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––——–—
-
 
 Next I might add a magnetic latch, stoppers for the buttons if the box is tipped upside down and plugs for the Usb-C cable holes.
 
