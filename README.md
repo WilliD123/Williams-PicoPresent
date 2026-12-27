@@ -57,22 +57,22 @@ Footprint:
 I decided to make a case that would protect the asic, pico and PCB while still allowing for the light, encrypt; decrypt buttons and 2 Usb-C cables for both power and the pico's programming. 
 
 I made a few renders :
-Case closed
+*Case closed*
 <img width="995" height="533" alt="Screenshot 2026-12-27 123311" src="https://github.com/user-attachments/assets/31eb6140-e59f-4e0d-9274-45181b52d956" />
 
-Case open fully
+*Case open fully*
 <img width="992" height="712" alt="Screenshot 2026-12-27 122944 (1)" src="https://github.com/user-attachments/assets/16fbf0f1-3a77-4422-8c87-fc1011d6e38c" />
 
 
 Along with actual pictures in fusion:
 
-Corner view
+*Corner view*
 <img width="1891" height="1068" alt="Screenshot 2026-12-27 123453" src="https://github.com/user-attachments/assets/56ef1ead-7bf3-4471-b1c9-0f7123f9b553" />
 
-Top Down view
+*Top Down view*
 <img width="1917" height="1077" alt="Screenshot 2026-12-27 123445" src="https://github.com/user-attachments/assets/9e7d2bda-64fb-4d6d-8828-5cfc47713bb3" />
 
-Back view
+*Back view*
 <img width="1912" height="1078" alt="Screenshot 2026-12-27 123514" src="https://github.com/user-attachments/assets/6b29c8e3-a3b6-4220-8926-c3e84e4d518e" />
 
 
