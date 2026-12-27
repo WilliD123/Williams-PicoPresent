@@ -80,7 +80,7 @@ Along with actual pictures in fusion:
 
 <img width="1912" height="1078" alt="Screenshot 2026-12-27 123514" src="https://github.com/user-attachments/assets/6b29c8e3-a3b6-4220-8926-c3e84e4d518e" />*Back View*
 
-––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––——
+––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––——–—
 
 Next I might add a magnetic latch, stoppers for the buttons if the box is tipped upside down and plugs for the Usb-C cable holes.
 
